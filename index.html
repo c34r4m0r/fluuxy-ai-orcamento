@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Fluuxy AI — Orçamento Site Pessoal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Fluuxy <span>AI</span></h1>
+  <p>Orçamento — Site Pessoal / Portfólio</p>
+</header>
+
+<form id="orcamentoForm">
+
+  <label>Email do cliente</label>
+  <input type="email" id="email" placeholder="cliente@email.com" required>
+
+  <fieldset>
+    <legend>Quantidade de páginas</legend>
+    <label><input type="radio" name="paginas" value="1 página"> 1 página</label>
+    <label><input type="radio" name="paginas" value="Até 3 páginas"> Até 3 páginas</label>
+    <label><input type="radio" name="paginas" value="Até 5 páginas"> Até 5 páginas</label>
+    <label><input type="radio" name="paginas" value="Mais de 5 páginas"> Mais de 5 páginas</label>
+  </fieldset>
+
+  <fieldset>
+    <legend>Design</legend>
+    <label><input type="radio" name="design" value="Template adaptado"> Template adaptado</label>
+    <label><input type="radio" name="design" value="Design personalizado"> Design personalizado</label>
+    <label><input type="radio" name="design" value="UX + UI completo"> UX + UI completo</label>
+  </fieldset>
+
+  <fieldset>
+    <legend>Conteúdo</legend>
+    <label><input type="radio" name="conteudo" value="Cliente envia tudo"> Cliente envia tudo</label>
+    <label><input type="radio" name="conteudo" value="Ajuste de textos"> Ajuste de textos</label>
+    <label><input type="radio" name="conteudo" value="Copywriting completo"> Copywriting completo</label>
+  </fieldset>
+
+  <fieldset>
+    <legend>Funcionalidades extras</legend>
+    <label><input type="checkbox" value="Formulário funcional"> Formulário funcional</label>
+    <label><input type="checkbox" value="Integração WhatsApp"> Integração WhatsApp</label>
+    <label><input type="checkbox" value="Animações suaves"> Animações suaves</label>
+    <label><input type="checkbox" value="Multilíngue"> Multilíngue</label>
+  </fieldset>
+
+  <fieldset>
+    <legend>Prazo</legend>
+    <label><input type="radio" name="prazo" value="Prazo normal (15 dias)"> Prazo normal (15 dias)</label>
+    <label><input type="radio" name="prazo" value="Prioritário (7 dias)"> Prioritário (7 dias)</label>
+    <label><input type="radio" name="prazo" value="Urgente (3–5 dias)"> Urgente (3–5 dias)</label>
+  </fieldset>
+
+  <fieldset>
+    <legend>Manutenção</legend>
+    <label><input type="radio" name="manutencao" value="Sem manutenção"> Não preciso</label>
+    <label><input type="radio" name="manutencao" value="Manutenção mensal"> Manutenção mensal</label>
+  </fieldset>
+
+  <fieldset>
+    <legend>SEO básico</legend>
+    <label><input type="radio" name="seo" value="Sem SEO"> Não preciso</label>
+    <label><input type="radio" name="seo" value="SEO básico"> SEO básico</label>
+  </fieldset>
+
+  <fieldset>
+    <legend>Treinamento</legend>
+    <label><input type="radio" name="treinamento" value="Sem treinamento"> Não preciso</label>
+    <label><input type="radio" name="treinamento" value="Treinamento para atualização"> Quero treinamento</label>
+  </fieldset>
+
+  <button type="button" onclick="gerarCSV()">Gerar CSV</button>
+
+</form>
+
+<footer>
+  © 2026 — Fluuxy AI
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
